@@ -42,7 +42,7 @@
         ],
         [
           "Mikä on ilmaista ja mitä Pro tuo?",
-          "Ilmaisversiossa on kaikki ominaisuudet ja se säilyttää 5 uusinta tallennusta. Pro on kertaosto, joka avaa rajattomat tallennukset, omat tunnisteet sekä Markdown-viennin ja varmuuskopion, ja se toimii perhejaon kanssa. SaveTagissa ei ole minkäänlaista tilausta. Androidissa tämän oston käsittelee Google Play App Storen sijaan, emmekä saa tai tallenna maksutietoja silloinkaan."
+          "Ilmaisversiossa on perusominaisuudet ja se säilyttää 5 uusinta tallennusta. iPhonessa Pro on kertaosto, joka avaa rajattomat tallennukset, omat tunnisteet sekä Markdown-viennin ja varmuuskopion, ja se toimii perhejaon kanssa. iPhone-versiossa ei ole minkäänlaista tilausta. Androidissa katso Google Play -sivulta, miten Pro ostetaan."
         ],
         [
           "Ostin Pron, mutta uudessa laitteessa se näkyy lukittuna.",
@@ -158,7 +158,7 @@
         ],
         [
           "Hva er gratis, og hva gir Pro?",
-          "Gratisversjonen har alle funksjoner og beholder de 5 siste lagringene dine. Pro er et engangskjøp som låser opp ubegrenset antall lagringer, egne tagger samt Markdown-eksport og sikkerhetskopi, og det virker med Familiedeling. SaveTag har ingen abonnementsordning. På Android behandles dette kjøpet av Google Play i stedet for App Store, og heller ikke der mottar eller lagrer vi betalingsopplysninger."
+          "Gratisversjonen har grunnfunksjonene og beholder de 5 siste lagringene dine. På iPhone er Pro et engangskjøp som låser opp ubegrenset antall lagringer, egne tagger samt Markdown-eksport og sikkerhetskopi, og det virker med Familiedeling. iPhone-versjonen har ingen abonnementsordning. På Android ser du på Google Play-siden hvordan du kjøper Pro."
         ],
         [
           "Jeg kjøpte Pro, men på en ny enhet er det låst.",
@@ -274,7 +274,7 @@
         ],
         [
           "Что бесплатно и что даёт Pro?",
-          "В бесплатной версии доступны все функции, и она хранит 5 последних сохранений. Pro — разовая покупка, которая снимает ограничение на количество сохранений и открывает собственные теги, экспорт и резервную копию в Markdown; поддерживается «Семейный доступ». Никакой подписки в SaveTag нет. На Android эта покупка обрабатывается через Google Play вместо App Store, и мы точно так же не получаем и не храним данные об оплате."
+          "В бесплатной версии доступны основные функции, и она хранит 5 последних сохранений. На iPhone Pro — разовая покупка, которая снимает ограничение на количество сохранений и открывает собственные теги, экспорт и резервную копию в Markdown; поддерживается «Семейный доступ». В версии для iPhone никакой подписки нет. Как купить Pro на Android, смотрите на странице Google Play."
         ],
         [
           "Я купил Pro, но на новом устройстве всё заблокировано.",

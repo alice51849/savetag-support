@@ -110,7 +110,7 @@ review), and make sure the privacy URL inside the app points at the live page.
 - Search ranks by closeness in meaning over titles, descriptions, tags and
   addresses, on device.
 - Rediscover is a short daily review of saves that have not been opened yet.
-- Free tier: every feature, latest 5 saves (`LibraryStore.freeItemLimit`).
+- Free tier: usable without a purchase, latest 5 saves (`LibraryStore.freeItemLimit`).
 - Pro is a one-time purchase (`com.alice51849.SaveTag.lifetime`), never a
   subscription: unlimited saves, custom tags, Markdown export and backup,
   Family Sharing.

@@ -14,7 +14,7 @@
 - Search: ranks titles, descriptions, tags and addresses by closeness in
   meaning, on device.
 - Rediscover: a short daily review of saves that have not been opened.
-- Free: every feature, with the latest 5 saves kept.
+- Free: usable without a purchase, with the latest 5 saves kept.
 - Pro: a one-time purchase, never a subscription. Unlimited saves, custom tags,
   Markdown export and backup, Family Sharing.
 - Link previews: when a link is saved, the app requests that page on device,
